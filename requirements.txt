@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+langchain-core
+pydantic
+pydantic-settings
+beautifulsoup4
+faiss-cpu
+pandas
+tqdm
